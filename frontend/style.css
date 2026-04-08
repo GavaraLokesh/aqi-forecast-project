@@ -1,0 +1,25 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+    color:white;
+    text-align:center;
+}
+
+.container {
+    max-width:600px;
+    margin:auto;
+    padding:20px;
+}
+
+input,button {
+    padding:10px;
+    margin:5px;
+    width:80%;
+    border-radius:8px;
+    border:none;
+}
+
+button {
+    background:#00e6e6;
+    font-weight:bold;
+}
